@@ -41,7 +41,6 @@ Y descargarlos en formato:
 - Generación de QR en tiempo real
 - Interfaz moderna y profesional
 - Diseño futurista estilo cyber
-- Descarga en formato PNG
 - Descarga en formato JPG con fondo blanco
 - Alertas profesionales con SweetAlert2
 - No requiere backend
