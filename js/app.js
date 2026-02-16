@@ -20,7 +20,7 @@ createApp({
                 Swal.fire({
                     icon: "warning",
                     title: "Campo requerido",
-                    text: "Ingresa una CURP o matrícula"
+                    text: "Ingresa un código, url, matricula válida."
                 });
                 return;
             }
